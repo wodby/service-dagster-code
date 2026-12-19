@@ -12,8 +12,8 @@ labels:
 # Dagster as the webserver and daemon.
 options:
 - version: '1'
-  tag: '1.13.34'
-  digest: sha256:41ecb7a3b3dc0e8d8da094016b646cae64224cc930cddd980c78bac3990f4ed1
+  tag: '1.13.35'
+  digest: sha256:a84b830cb977ac3c4899482b532995853c12941284c1d0934a10cd6aad994e82
   default: true
 
 # Dagster's webserver and daemon load the code location over gRPC.
